@@ -6,3 +6,7 @@
 
 # IDE files
 .idea/
+
+# Task 4 student data and accidental file
+Task 4/Students.txt
+Task 4/Student.stxt
